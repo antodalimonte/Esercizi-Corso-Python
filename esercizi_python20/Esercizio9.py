@@ -1,0 +1,10 @@
+n1 = float(input("Inserisci il primo numero: "))
+n2 = float(input("Inserisci il secondo numero: "))
+
+print(f"Addizione (+): {n1 + n2}")
+print(f"Sottrazione (-): {n1 - n2}")
+print(f"Moltiplicazione (*): {n1 * n2}")
+print(f"Divisione (/): {n1 / n2}")
+print(f"Divisione intera (//): {n1 // n2}")
+print(f"Modulo (%): {n1 % n2}")
+print(f"Potenza (**): {n1 ** n2}")
