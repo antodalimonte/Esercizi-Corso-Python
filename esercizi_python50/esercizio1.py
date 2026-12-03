@@ -1,5 +1,5 @@
 def saluta(nome):
-    return (f"Ciao, {nome}!")
+    return (f"Ciao, {nome}!") 
 
 print(saluta("Anna"))
 print(saluta("Luca"))
