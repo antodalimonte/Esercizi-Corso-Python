@@ -23,3 +23,12 @@ def main():
             importo = int(input("Importo da versare: "))
             saldo = versa(saldo, importo)
             print(f"Saldo aggiornato: {saldo} euro")
+        elif scelta == 3:
+            importo = int(input("Importo: "))
+            saldo = preleva(saldo, importo)
+            print(f"Saldo aggiornato: {saldo} euro")
+        elif scelta == 0:
+            print("Arrivederci")
+            break
+
+main()
